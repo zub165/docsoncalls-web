@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <title>Doctor On Call — See a doctor online</title>
+  <meta name="description" content="Book a doctor, chat with your care team, share records and pay securely — Doctor On Call on web, iPhone and Android.">
+  <meta name="theme-color" content="#9f1239">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Doctor On Call — See a doctor online">
+  <meta property="og:description" content="Book a visit, message your doctor, share records, pay securely. Plans from $75/month.">
+  <meta property="og:url" content="https://docsoncalls.com/flyer.html">
+  <meta property="og:image" content="https://docsoncalls.com/flyer.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/email-logo.png">
+  <style>
+    :root {
+      --red: #9f1239; --red2: #e11d48; --gold: #f59e0b; --page: #fff7ed;
+      --ink: #1f2937; --muted: #6b7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--page); color: var(--ink); line-height: 1.45;
+      display: flex; justify-content: center; padding: 16px;
+    }
+    .flyer {
+      width: 100%; max-width: 560px; background: #fff; border-radius: 28px; overflow: hidden;
+      box-shadow: 0 20px 50px rgba(159, 18, 57, .18);
+    }
+    .hero {
+      position: relative; padding: 28px 26px 30px; color: #fff; text-align: center;
+      background: radial-gradient(circle at 85% 10%, rgba(245, 158, 11, .45), transparent 45%),
+                  linear-gradient(140deg, var(--red) 0%, var(--red2) 100%);
+    }
+    .ribbon {
+      display: inline-block; background: var(--gold); color: #451a03; font-weight: 800;
+      font-size: 13px; letter-spacing: .6px; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 16px;
+    }
+    .logo {
+      width: 96px; height: 96px; border-radius: 50%; background: #fff; padding: 6px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, .2); display: block; margin: 0 auto 12px;
+    }
+    h1 { font-size: 34px; line-height: 1.1; letter-spacing: -.5px; }
+    .tagline { margin-top: 8px; font-size: 17px; opacity: .95; }
+    .content { padding: 22px 22px 8px; }
+    h2 { font-size: 18px; color: var(--red); margin: 4px 0 12px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .card { border-radius: 16px; padding: 14px; color: #fff; }
+    .card b { display: block; font-size: 15px; margin: 4px 0 2px; }
+    .card span { font-size: 12.5px; opacity: .95; }
+    .card .ico { font-size: 22px; }
+    .c1 { background: linear-gradient(135deg, #be123c, #f43f5e); }
+    .c2 { background: linear-gradient(135deg, #b45309, #f59e0b); }
+    .c3 { background: linear-gradient(135deg, #0f766e, #14b8a6); }
+    .c4 { background: linear-gradient(135deg, #1d4ed8, #3b82f6); }
+    .c5 { background: linear-gradient(135deg, #7e22ce, #a855f7); }
+    .c6 { background: linear-gradient(135deg, #15803d, #22c55e); }
+    .steps { display: grid; gap: 8px; margin: 4px 0 6px; }
+    .step { display: flex; gap: 12px; align-items: center; background: var(--page); border-radius: 14px; padding: 10px 12px; }
+    .num {
+      flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--red); color: #fff;
+      display: grid; place-items: center; font-weight: 800;
+    }
+    .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .plan { border: 2px solid #fde68a; border-radius: 16px; padding: 12px 8px; text-align: center; background: #fffbeb; }
+    .plan.best { border-color: var(--red); background: #fff1f2; }
+    .plan .name { font-weight: 800; color: var(--red); }
+    .plan .price { font-size: 24px; font-weight: 900; }
+    .plan .price small { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .plan .meta { font-size: 12px; color: var(--muted); }
+    .note { font-size: 12.5px; color: var(--muted); margin-top: 8px; text-align: center; }
+    .ctas { display: grid; gap: 10px; padding: 18px 22px 22px; }
+    .btn {
+      display: block; text-align: center; text-decoration: none; font-weight: 800; font-size: 16px;
+      padding: 14px; border-radius: 14px;
+    }
+    .primary { background: var(--red); color: #fff; }
+    .play { background: #111827; color: #fff; }
+    .wa { background: #16a34a; color: #fff; }
+    footer { background: #111827; color: #d1d5db; text-align: center; font-size: 12px; padding: 14px; }
+    footer a { color: #fde68a; text-decoration: none; }
+    .safety { font-size: 11.5px; color: var(--muted); text-align: center; padding: 0 22px 14px; }
+  </style>
+</head>
+<body>
+  <main class="flyer">
+    <section class="hero">
+      <div class="ribbon">See a doctor from home</div>
+      <img class="logo" src="/email-logo.png" alt="Doctor On Call">
+      <h1>Doctor On Call</h1>
+      <p class="tagline">Book a visit, chat with your doctor, share records and pay securely — all in one app.</p>
+    </section>
+
+    <section class="content">
+      <h2>Everything your care needs</h2>
+      <div class="grid">
+        <div class="card c1"><div class="ico">📅</div><b>Book a doctor</b><span>Pick a time; taken slots are blocked so there is no double booking.</span></div>
+        <div class="card c2"><div class="ico">💬</div><b>Care messages</b><span>Chat per visit with Sent / Read ticks and alerts.</span></div>
+        <div class="card c3"><div class="ico">🎥</div><b>Video visits</b><span>Meet your doctor in the browser at visit time.</span></div>
+        <div class="card c4"><div class="ico">📁</div><b>Share records</b><span>Send notes and files to your doctor; see when they are viewed.</span></div>
+        <div class="card c5"><div class="ico">🏥</div><b>Hospitals &amp; ER wait</b><span>Find nearby ERs, urgent care and walk-in clinics.</span></div>
+        <div class="card c6"><div class="ico">🔒</div><b>Safe billing</b><span>Stripe checkout, receipts, and auto-refund of double charges.</span></div>
+      </div>
+
+      <h2 style="margin-top:20px">How it works</h2>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><b>Sign up free</b> on web, iPhone or Android.</div></div>
+        <div class="step"><div class="num">2</div><div><b>Book a doctor</b> and pick an open time.</div></div>
+        <div class="step"><div class="num">3</div><div><b>Message &amp; meet</b> online — then pay with a receipt.</div></div>
+      </div>
+
+      <h2 style="margin-top:20px">Monthly plans</h2>
+      <div class="plans">
+        <div class="plan"><div class="name">Basic</div><div class="price">$75<small>/mo</small></div><div class="meta">1 visit</div></div>
+        <div class="plan best"><div class="name">Gold</div><div class="price">$125<small>/mo</small></div><div class="meta">2 visits · AI</div></div>
+        <div class="plan"><div class="name">Premium</div><div class="price">$250<small>/mo</small></div><div class="meta">3 visits · AI</div></div>
+      </div>
+      <p class="note">Or pay per visit — your doctor bills you in the app.</p>
+    </section>
+
+    <section class="ctas">
+      <a class="btn primary" href="https://docsoncalls.com/?utm_source=flyer">Open Doctor On Call (web &amp; iPhone)</a>
+      <a class="btn play" href="https://play.google.com/store/apps/details?id=com.doctoroncall.emr&amp;utm_source=flyer">Get it on Google Play</a>
+      <a class="btn wa" href="https://wa.me/?text=Doctor%20On%20Call%20%E2%80%94%20book%20a%20doctor%2C%20chat%20and%20pay%20securely%3A%20https%3A%2F%2Fdocsoncalls.com%2Fflyer.html">Share on WhatsApp</a>
+    </section>
+
+    <p class="safety">Not for emergencies — call your local emergency number. Doctor On Call does not replace in-person care when needed.</p>
+    <footer>
+      © Doctor On Call · <a href="https://docsoncalls.com/privacy.html">Privacy</a> ·
+      <a href="https://docsoncalls.com/support.html">Support</a> ·
+      <a href="https://docsoncalls.com/delete.html">Delete account</a> · zub165@yahoo.com
+    </footer>
+  </main>
+</body>
+</html>
